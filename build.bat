@@ -1,0 +1,1 @@
+gradlew build -x :ui:npmInstall -x  :ui:assembleFrontend --info -x test -x :ui:test

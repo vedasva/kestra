@@ -28,7 +28,7 @@ public class RunContextProperty<T> {
     private final Task task;
     private final AbstractTrigger trigger;
 
-    RunContextProperty(Property<T> property, RunContext runContext) {
+    public RunContextProperty(Property<T> property, RunContext runContext) {
         this.property = property;
         this.runContext = runContext;
         this.task = ((DefaultRunContext) runContext).getTask();
